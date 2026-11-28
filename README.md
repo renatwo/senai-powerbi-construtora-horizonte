@@ -50,6 +50,13 @@ Power BI Desktop, Power BI Service, Power Query, DAX, modelagem de dados, KPIs, 
 
 Abra o arquivo PBIX no Power BI Desktop (a ser adicionado pelo autor), ou acesse o link público quando disponível. Os temas podem ser importados em Design > Importar tema.
 
+
+## 🌐 Dashboard Interativo
+
+Explore o dashboard completo da Construtora Horizonte, com filtros dinâmicos, indicadores de desempenho e navegação interativa entre as três páginas.
+
+[📊 Acessar Dashboard no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMmRhZDU0ODItNzFjNS00MDlkLThjOTYtOTAyMjVkNzMwMWU2IiwidCI6ImIxMDUxYzRiLTNiOTQtNDFhYi05NDQxLWU3M2E3MjM0MmZkZCJ9)
+
 ## Autor
 
 Renato Queiroz — projeto educacional SENAI.
