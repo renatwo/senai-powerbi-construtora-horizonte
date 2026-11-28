@@ -1,0 +1,33 @@
+{
+  "name": "Horizonte - Fontes profissionais",
+  "dataColors": [
+    "#2455D6",
+    "#F57900",
+    "#008F99",
+    "#C62828",
+    "#14213D",
+    "#4D89D9"
+  ],
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 12,
+      "color": "#14213D"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 16,
+      "color": "#14213D"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#14213D"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#14213D"
+    }
+  }
+}

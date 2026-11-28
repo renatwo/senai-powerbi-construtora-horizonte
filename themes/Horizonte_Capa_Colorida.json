@@ -1,0 +1,97 @@
+{
+  "name": "Horizonte - Capa Colorida",
+  "dataColors": [
+    "#0047B6",
+    "#F28E2B",
+    "#008F99",
+    "#C62828",
+    "#14213D",
+    "#4E88D7",
+    "#2E7D32"
+  ],
+  "background": "#F1F5F9",
+  "foreground": "#14213D",
+  "tableAccent": "#0047B6",
+  "visualStyles": {
+    "cardVisual": {
+      "*": {
+        "value": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#14213D"
+              }
+            },
+            "fontFamily": "Segoe UI",
+            "fontSize": 26,
+            "bold": true
+          }
+        ],
+        "label": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#475569"
+              }
+            },
+            "fontFamily": "Segoe UI",
+            "fontSize": 12
+          }
+        ],
+        "cardCalloutArea": [
+          {
+            "show": true,
+            "backgroundFillColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "backgroundTransparency": 100,
+            "rectangleRoundedCurve": 12
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#14213D"
+              }
+            },
+            "fontSize": 26,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#475569"
+              }
+            },
+            "fontSize": 12
+          }
+        ],
+        "background": [
+          {
+            "show": false,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 100
+          }
+        ]
+      }
+    }
+  }
+}

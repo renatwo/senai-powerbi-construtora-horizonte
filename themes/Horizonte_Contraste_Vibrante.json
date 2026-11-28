@@ -1,0 +1,169 @@
+{
+  "name": "Horizonte - Contraste Vibrante",
+  "dataColors": [
+    "#0057D9",
+    "#F57900",
+    "#00858C",
+    "#D22532",
+    "#6236C9",
+    "#1479C9",
+    "#16834B",
+    "#14213D"
+  ],
+  "background": "#F1F5F9",
+  "foreground": "#10284F",
+  "tableAccent": "#0057D9",
+  "visualStyles": {
+    "cardVisual": {
+      "*": {
+        "value": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#10284F"
+              }
+            },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 34,
+            "bold": true
+          }
+        ],
+        "label": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#334B68"
+              }
+            },
+            "fontFamily": "Segoe UI",
+            "fontSize": 13
+          }
+        ],
+        "cardCalloutArea": [
+          {
+            "show": true,
+            "backgroundFillColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "backgroundTransparency": 100,
+            "rectangleRoundedCurve": 12
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#10284F"
+              }
+            },
+            "fontSize": 34,
+            "fontFamily": "Segoe UI Semibold",
+            "bold": true
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#334B68"
+              }
+            },
+            "fontSize": 13
+          }
+        ],
+        "background": [
+          {
+            "show": false,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 100
+          }
+        ]
+      }
+    },
+    "barChart": {
+      "*": {
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#10284F"
+              }
+            },
+            "fontSize": 15,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#10284F"
+              }
+            },
+            "fontSize": 15,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#10284F"
+              }
+            },
+            "fontSize": 15,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    }
+  },
+  "good": "#00804A",
+  "neutral": "#E96A00",
+  "bad": "#D22532",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 34,
+      "color": "#10284F"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 15,
+      "color": "#10284F"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 12,
+      "color": "#334B68"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#10284F"
+    }
+  }
+}

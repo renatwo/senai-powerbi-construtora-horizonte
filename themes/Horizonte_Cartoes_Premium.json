@@ -1,0 +1,95 @@
+{
+  "name": "Horizonte - Cartoes Premium",
+  "dataColors": [
+    "#0047B6",
+    "#F28E2B",
+    "#2E7D32",
+    "#C62828",
+    "#14213D"
+  ],
+  "background": "#F1F5F9",
+  "foreground": "#14213D",
+  "tableAccent": "#0047B6",
+  "visualStyles": {
+    "cardVisual": {
+      "*": {
+        "value": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "fontFamily": "Segoe UI",
+            "fontSize": 26,
+            "bold": true
+          }
+        ],
+        "label": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F28E2B"
+              }
+            },
+            "fontFamily": "Segoe UI",
+            "fontSize": 12
+          }
+        ],
+        "cardCalloutArea": [
+          {
+            "show": true,
+            "backgroundFillColor": {
+              "solid": {
+                "color": "#14213D"
+              }
+            },
+            "backgroundTransparency": 0,
+            "rectangleRoundedCurve": 12
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "fontSize": 26,
+            "fontFamily": "Segoe UI"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F28E2B"
+              }
+            },
+            "fontSize": 12
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#14213D"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Construtora Horizonte",
+  "dataColors": [
+    "#0047B6",
+    "#F28E2B",
+    "#2E7D32",
+    "#C62828",
+    "#14213D"
+  ],
+  "background": "#F1F5F9",
+  "foreground": "#14213D",
+  "tableAccent": "#0047B6",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI"
+    },
+    "title": {
+      "fontFace": "Segoe UI"
+    },
+    "callout": {
+      "fontFace": "Segoe UI"
+    },
+    "header": {
+      "fontFace": "Segoe UI"
+    }
+  }
+}
